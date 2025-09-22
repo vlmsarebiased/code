@@ -1,27 +1,4 @@
 # Vision Language Models are Biased
-
-<div align="center">    
-  <p style="font-size: 20px;">by 
-    <a href="https://anvo25.github.io/">An Vo</a><sup>1*</sup>,
-    <a href="https://nkn002.github.io/">Khai-Nguyen Nguyen</a><sup>2*</sup>,
-    <a href="https://taesiri.ai/">Mohammad Reza Taesiri</a><sup>3</sup>, 
-    <a href="https://www.linkedin.com/in/dang-thi-tuong-vy-00a357278/">Vy Tuong Dang</a><sup>1</sup>, 
-    <a href="https://anhnguyen.me/research/">Anh Totti Nguyen</a><sup>4†</sup>, 
-    <a href="https://www.resl.kaist.ac.kr/members/director">Daeyoung Kim</a><sup>1†</sup>
-  </p>
-  <p>
-    <sup>*</sup>Equal contribution<br>
-    <sup>†</sup>Equal advising<br>
-    <sup>1</sup>KAIST, <sup>2</sup>College of William and Mary, <sup>3</sup>University of Alberta, <sup>4</sup>Auburn University
-  </p>
-
-[![Project Page](https://img.shields.io/badge/Project_Page-vlmsarebiased.github.io-blue.svg)](https://vlmsarebiased.github.io)
-[![arXiv](https://img.shields.io/badge/arXiv-2505.23941-b31b1b.svg)](https://arxiv.org/abs/2505.23941)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/anvo25/vlms-are-biased)
-[![Code License](https://img.shields.io/badge/Code_License-MIT-green.svg)](LICENSE)
-
-</div>
-
 ---
 
 ## 📌 Abstract
@@ -31,7 +8,7 @@
   <img src="./figures/overview.png" alt="VLMBias Overview" width="80%"/>
 </p>
 
-*Large language models (LLMs) memorize a vast amount of prior knowledge from the Internet that help them on downstream tasks but also may notoriously sway their outputs towards wrong or biased answers. In this work, we test how the knowledge about popular subjects hurt the accuracy of vision language models (VLMs) on standard, objective visual tasks of counting and identification. We find that state-of-the-art VLMs are **strongly biased** (e.g., unable to recognize a fourth stripe has been added to a 3-stripe Adidas logo) scoring an average of 17.05% accuracy in counting (e.g., counting stripes in an Adidas-like logo) across 7 diverse domains from animals, logos, chess, boardgames, optical illusions, to patterned grids. Insert text (e.g., "Adidas") describing the subject name into the counterfactual image further decreases VLM accuracy. The biases in VLMs are so strong that instructing them to double-check their results or rely exclusively on image details to answer improves counting accuracy by only +2 points, on average. Our work presents an interesting failure mode in VLMs and an automated framework for testing VLM biases. Code and data are available at: [vlmsarebiased.github.io](https://vlmsarebiased.github.io)*
+*Large language models (LLMs) memorize a vast amount of prior knowledge from the Internet that help them on downstream tasks but also may notoriously sway their outputs towards wrong or biased answers. In this work, we test how the knowledge about popular subjects hurt the accuracy of vision language models (VLMs) on standard, objective visual tasks of counting and identification. We find that state-of-the-art VLMs are **strongly biased** (e.g., unable to recognize a fourth stripe has been added to a 3-stripe Adidas logo) scoring an average of 17.05% accuracy in counting (e.g., counting stripes in an Adidas-like logo) across 7 diverse domains from animals, logos, chess, boardgames, optical illusions, to patterned grids. Insert text (e.g., "Adidas") describing the subject name into the counterfactual image further decreases VLM accuracy. The biases in VLMs are so strong that instructing them to double-check their results or rely exclusively on image details to answer improves counting accuracy by only +2 points, on average. Our work presents an interesting failure mode in VLMs and an automated framework for testing VLM biases.*
 
 
 ---
@@ -47,7 +24,7 @@ Use [these examples](./examples) where most tested models fail to answer.
 **If you just want to use our dataset for evaluation or research:**
 
 📥 **Download the complete dataset from Hugging Face** with full images and prompts:
-- Go to our [Hugging Face dataset](https://huggingface.co/datasets/anvo25/vlms-are-biased)
+- Go to our Hugging Face dataset
 - Download ready-to-use images with corresponding prompts
 
 This is the fastest way to get started.
@@ -128,20 +105,4 @@ vlms-are-biased/
 │   └── ...
 ├── vlms-are-biased-notitle/       # Output: images without titles
 └── vlms-are-biased-in_image_title/ # Output: images with titles
-```
-
----
-
-## 📖 Citation
-
-```bibtex
-@misc{vlmsarebiased,
-      title={Vision Language Models are Biased}, 
-      author={An Vo and Khai-Nguyen Nguyen and Mohammad Reza Taesiri and Vy Tuong Dang and Anh Totti Nguyen and Daeyoung Kim},
-      year={2025},
-      eprint={2505.23941},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2505.23941}, 
-}
 ```
